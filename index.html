@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>billeguitar - La Tienda de las Leyendas</title>
+    <style>
+        :root {
+            --primary-color: #e50914; /* Rock red */
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --accent-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #fff;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+            color: #ffffff;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 800px;
+            margin: 0 auto;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: #b80710;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .story, .products, .contact {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .youtube-links {
+            margin: 20px 0 30px 0;
+            text-align: center;
+        }
+
+        .youtube-links p {
+            font-size: 16px;
+            color: #aaa;
+            margin-bottom: 15px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #fff;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #aaa;
+        }
+
+        .contact ul {
+            list-style: none;
+            padding: 0;
+            font-size: 18px;
+        }
+
+        .contact li {
+            margin-bottom: 10px;
+        }
+
+        .contact strong {
+            color: var(--primary-color);
+        }
+
+        footer {
+            background-color: #0d0d0d;
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">billeguitar</div>
+        <nav>
+            <a href="#historia">Nuestra Historia</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>billeguitar</h1>
+        <p>El sonido de las leyendas. La tienda que patrocinó los solos más épicos del Rock y el Metal ahora pone en tus manos las guitarras de tus ídolos.</p>
+        <a href="#catalogo" class="btn">Ver Catálogo</a>
+    </div>
+
+    <div class="container">
+        <section id="historia" class="story">
+            <h2>Nuestra Historia</h2>
+            <p>Fundada en la década de los 80s, <strong>billeguitar</strong> nació con un solo objetivo: llevar la potencia del rock a las manos de los músicos más ambiciosos. A lo largo de los años, nos convertimos en el principal patrocinador y proveedor de los artistas más icónicos del género. Tuvimos el honor de apoyar a leyendas como <strong>Slash</strong> (Guns N' Roses), entregándole los instrumentos con los que crearía los riffs inmortales de <em>Appetite for Destruction</em>, y a <strong>Kirk Hammett</strong> (Metallica), perfeccionando su sonido para los clásicos solos que definieron el thrash metal.</p>
+            <p>Hoy, mantenemos vivo ese legado, ofreciendo modelos idénticos o inspirados en los que ellos hicieron legendarios en los escenarios de Metallica y Guns N' Roses.</p>
+        </section>
+
+        <section id="catalogo" class="products">
+            <h2>Modelos del Rock y Metal</h2>
+            
+            <div class="youtube-links">
+                <p>Revive los mejores momentos musicales:</p>
+                <a href="https://www.youtube.com/watch?v=ss-s3Ag8krY" target="_blank" class="btn" style="margin: 5px;">Video 1: Slash</a>
+                <a href="https://www.youtube.com/watch?v=FF0LJNtOtgE" target="_blank" class="btn" style="margin: 5px;">Video 2: Kirk Hammett</a>
+            </div>
+
+            <div class="grid">
+                
+                <div class="card">
+                    <img src="guitarra.jpg" alt="Guitarra Gibson Les Paul Standard - Slash Style">
+                    <div class="card-content">
+                        <h3>Gibson Les Paul Standard (Slash Style)</h3>
+                        <p>La guitarra clásica de Guns N' Roses. Con cuerpo de caoba y pastillas humbucker, es perfecta para lograr el tono cálido y saturado del rock clásico.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="guitarra2.jpg" alt="Guitarra ESP Kirk Hammett Signature">
+                    <div class="card-content">
+                        <h3>ESP Kirk Hammett Signature</h3>
+                        <p>El arma definitiva para el metal. Equipada con pastillas activas EMG y puente Floyd Rose para soportar los solos y riffs más rápidos de Metallica.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="guitarra3.jpg" alt="Guitarra Gibson Explorer - Metallica Style">
+                    <div class="card-content">
+                        <h3>Gibson Explorer (Metallic Style)</h3>
+                        <p>Un modelo icónico utilizado en la era clásica de Metallica. Su diseño agresivo y resonancia profunda definen el sonido rítmico pesado.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <h2>Contacto</h2>
+            <p>¿Tienes alguna consulta o deseas adquirir uno de nuestros instrumentos? Escríbenos o llámanos a los siguientes números de atención:</p>
+            <ul>
+                <li><strong>Correo electrónico:</strong> ericson13@gmail.com</li>
+                <li><strong>Teléfono / WhatsApp:</strong> 903149504</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 billeguitar. Todos los derechos reservados. El sonido del rock a tu medida.</p>
+    </footer>
+
+</body>
+</html>
